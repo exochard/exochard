@@ -5,19 +5,14 @@
 </picture>
 
 ```console
-$ exochard --status
-building   small tools that do one job and get out of the way
-running    models on one consumer GPU, servers on hardware I own
-learning   by breaking things on purpose and reading the logs
+$ exochard --whoami
+someone who takes things apart to see how they work,
+and sometimes manages to put them back together
 ```
 
-## How I build
+Most of what's here started with "I wonder if…".
+I tinker with AI models on my own GPU, keep a few servers alive at home, and break more things than I fix. That's the fun part.
 
-- **Local first.** If it can run on your machine, it does, and your data stays there.
-- **One job per tool.** Small enough to read in an afternoon, sharp enough to keep.
-- **Measured, or it didn't happen.** Benchmarks and logs over vibes.
-- **Delete before adding.** The best line of code is the one I removed.
+Lately I'm obsessed with making big models fit where they shouldn't.
 
-## Ask me about
-
-Squeezing large models into small GPUs · self-hosting without the pain · coding agents that check their own work
+If something here turns out useful to you, that makes my day.
